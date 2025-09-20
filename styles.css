@@ -1,16 +1,10 @@
-@font-face {
-  font-family: "EtchASketch";
-  src: url("Etchasketch-n6vR.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-}
 *{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 body{
-  font-family: "EtchASketch",sans-serif, Arial;
+  font-family:sans-serif, Arial;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -25,4 +19,71 @@ body{
 }
 h1{
   font-size: 40px;
+  margin-bottom: 10px;
+}
+button{
+  cursor: pointer;
+}
+#resize{
+  background-color: rgb(71, 114, 100);
+  color: white;
+  border: 2px solid yellow;
+  padding: 5px 3px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+#resize:hover{
+  background-color: rgb(53, 117, 96);
+  color: black;
+}
+.colors{
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+}
+.colors div{
+  display: flex;
+  flex-direction: column;
+  row-gap: 5px;
+}
+#black{
+  background-color: black;
+  border: 3px solid yellow;
+}
+#random{
+  background: linear-gradient(
+    to right,
+    red, orange, yellow, green, blue, indigo, violet
+  );
+  border: 2px solid gray;
+}
+#black, #random{
+  padding: 10px;
+}
+.row-grid{
+  display: flex;
+  flex: 1;
+}
+.square{
+  flex: 1;
+  border: 1px solid rgb(232, 232, 232);
+  background-color: white;
+}
+
+#grid{
+  display: flex;
+  flex-direction: column;
+  width: 256px;
+  height: 256px;
+  border: 10px solid rgb(216, 1, 5);
+  margin-bottom: 15px;
+}
+#container button{
+  background-color: rgb(48, 22, 22);
+  color: white;
+  font-size: 20px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 5px solid;
+  border-image: linear-gradient(to right, red, yellow, green, blue) 1;
 }
